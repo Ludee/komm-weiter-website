@@ -7,8 +7,8 @@ hide:
 hero_title: Vom Wärmeplan zur Umsetzung
 hero_lead: KommWeiter bündelt die Erfahrungen der Projekte im Förderaufruf „Vom Plan zur Wende“ und bereitet sie für Kommunen und Stadtwerke auf.
 hero_actions:
-  - text: Themen ansehen
-    link: themen/
+  - text: Über KommWeiter
+    link: projekt/
   - text: Projekte im Förderaufruf
     link: projekte/
 hero_image: assets/verlauf-fries-schmal-rgb.png
@@ -22,18 +22,18 @@ hero_image_position: center 10%
 <div class="kw-entries" markdown>
 
 <div markdown>
-### [Themen](themen/index.md)
-Was andere Kommunen bei Quartiersprojekten, Finanzierung, Verwaltung oder Daten gelernt haben.
+### [Über KommWeiter](projekt/index.md)
+KommWeiter ist das Synthese- und Transferprojekt im Förderaufruf „Vom Plan zur Wende“ des Bundesministeriums für Wirtschaft und Energie.
 </div>
 
 <div markdown>
 ### [Projekte](projekte/index.md)
-Alle Vorhaben im Förderaufruf mit Standort, Themenfokus und Ansprechperson.
+Alle Vorhaben im Förderaufruf mit Informationen, Standort und Themenfokus.
 </div>
 
 <div markdown>
 ### [Termine](termine/index.md)
-Komm.InFahrt, SW.aktiv und Vernetzungstreffen, mit Rückblicken und Folien.
+Veranstaltungen des Projektes und Vernetzungstreffen, mit Rückblicken und Ergebnissen.
 </div>
 
 </div>
