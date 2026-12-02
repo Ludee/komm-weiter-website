@@ -34,7 +34,7 @@ Das Fraunhofer-Institut für Umwelt-, Sicherheits- und Energietechnik UMSICHT in
 <div markdown>
 ### Institut für ökologische Wirtschaftsforschung
 
-Das IÖW ist ein gemeinnütziges Forschungsinstitut Berlin. Es untersucht, wie Wirtschaft, Unternehmen und Politik zu einer nachhaltigen Entwicklung beitragen können.
+Das IÖW ist ein gemeinnütziges Forschungsinstitut in Berlin. Es untersucht, wie Wirtschaft, Unternehmen und Politik zu einer nachhaltigen Entwicklung beitragen können.
 
 **Aufgaben in KommWeiter**
 
