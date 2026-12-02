@@ -80,13 +80,12 @@ nav:
   - Projekte: projekte/index.md
   - Themen:
       - themen/index.md
-      - themen/quartier.md
-      - themen/verwaltung.md
-      - themen/finanzierung.md
-      - themen/partizipation.md
-      - themen/energiesystem.md
-      - themen/daten.md
-      - themen/resilienz.md
+      - themen/fs1_quartier.md
+      - themen/fs2_energiesystem.md
+      - themen/fs3_verwaltung.md
+      - themen/fs4_kooperation.md
+      - themen/fs5_partizipation.md
+      - themen/fs6_daten.md
   - Ergebnisse: ergebnisse/index.md
   - Termine: termine/index.md
   - Aktuelles:
