@@ -12,38 +12,34 @@ Erkenntnisse aus den Projekten, geordnet nach den Fragen, die sich bei der Umset
 <div class="kw-entries" markdown>
 
 <div markdown>
-### [Quartier](quartier.md)
-Umsetzungsprojekte vorbereiten und auf andere Standorte übertragen.
+### [Quartier](fs1_quartier.md)
+Umsetzung der kommunalen Wärmeplanung im Quartier.
 </div>
 
 <div markdown>
-### [Verwaltung und Zuständigkeiten](verwaltung.md)
-Organisatorische und institutionelle Voraussetzungen der Umsetzung.
+### [Energiesystem](fs2_energiesystem.md)
+Wechselwirkung mit dem Energiesystem.
 </div>
 
 <div markdown>
-### [Finanzierung und Akteure](finanzierung.md)
-Finanzierungs- und Umsetzungsmodelle, Zusammenarbeit mit Stadtwerken.
+### [Kommunale Zuständigkeiten](fs3_verwaltung.md)
+Kommunale Zuständigkeiten sowie Unterstützungsmethoden/-formate für die kom-
+munalen kWP-Verantwortlichen.
 </div>
 
 <div markdown>
-### [Partizipation und Akzeptanz](partizipation.md)
-Bürgerinnen, Bürger und Gebäudeeigentümer einbinden.
+### [Kooperation](fs4_kooperation.md)
+Kooperation der Akteure vor Ort.
 </div>
 
 <div markdown>
-### [Energiesystem](energiesystem.md)
-Wechselwirkungen der Wärmeplanung mit Strom, Netzen und Sektorkopplung.
+### [Partizipation und Akzeptanz](fs5_partizipation.md)
+Partizipation und Akzeptanz.
 </div>
 
 <div markdown>
-### [Daten und Fortschreibung](daten.md)
-Datenbereitstellung, Datenschutz und Wissenstransfer für die Fortschreibung.
-</div>
-
-<div markdown>
-### [Resilienz](resilienz.md)
-Klimafolgen in der Umsetzung im Quartier berücksichtigen.
+### [Datenmanagement](fs6_daten.md)
+Datenmanagement und innerkommunaler Wissenstransfer für die Fortschreibung.
 </div>
 
 </div>

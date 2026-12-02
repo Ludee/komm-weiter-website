@@ -1,6 +1,6 @@
-# Finanzierung und Akteure
+# Kooperation der Akteure vor Ort
 
-Finanzierungs- und Umsetzungsmodelle für wirtschaftlich tragfähige Wärmelösungen.
+Kooperation zwischen Kommune und Akteuren vor Ort.
 { .kw-lead }
 
 *Synthesetext folgt.*
