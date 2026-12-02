@@ -53,7 +53,7 @@ KommWeiter wertet aus, wie die geförderten Projekte diese Schritte gehen, ergä
 
 <div class="kw-section kw-note" markdown>
 
-## Nächster Austausch
+## Veranstaltungshinweis
 
 Die Online-Reihe Komm.InFahrt findet alle drei Monate statt und richtet sich an Kommunen und kommunale Akteure. [Zur Anmeldung bei Fraunhofer UMSICHT](https://www.umsicht.fraunhofer.de/de/messen-veranstaltungen/komminfahrt.html)
 

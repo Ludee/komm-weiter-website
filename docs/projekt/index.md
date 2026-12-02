@@ -67,3 +67,4 @@ Informationen zur Antragstellung bietet [energieforschung.de](https://www.energi
 ## Kontakt
 
 *Kontaktadresse ergänzen.*
+ToDo: info-komm-weiter@lists erstellen
